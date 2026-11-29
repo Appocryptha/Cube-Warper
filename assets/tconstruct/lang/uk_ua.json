@@ -1,0 +1,16 @@
+{
+  "armor_stat.tconstruct.mining_speed": "швидкості добування",
+  "attribute.name.tconstruct.player.mining_speed_multiplier": "Швидкість добування",
+  "modifier.tconstruct.jagged.mining_speed": "Швидкість добування",
+  "modifier.tconstruct.stonebound.mining_speed": "Швидкість добування",
+  "tool_stat.tconstruct.armor_toughness": "Твердість броні: ",
+  "tool_stat.tconstruct.attack_damage": "Шкода зблизька: ",
+  "tool_stat.tconstruct.block_amount": "Блокування: ",
+  "tool_stat.tconstruct.draw_speed": "Шв. натягу: ",
+  "tool_stat.tconstruct.harvest_tier": "Рівень: ",
+  "tool_stat.tconstruct.knockback_resistance": "Опір відкиданню: ",
+  "tool_stat.tconstruct.mining_speed": "Шв. добування: ",
+  "tool_stat.tconstruct.projectile_damage": "Сила пострілу: ",
+  "tool_stat.tconstruct.tank_capacity": "Місткість бака: ",
+  "tool_stat.tconstruct.use_item_speed": "Шв. використання: "
+}

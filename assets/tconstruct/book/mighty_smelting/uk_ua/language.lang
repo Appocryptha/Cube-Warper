@@ -1,0 +1,39 @@
+intro=Вступ
+entity_melting=Топлення сутностей
+melee_harvest_materials=Загальні матеріали 3-го рівня
+melee_harvest_materials.subtext=Ці матеріали можна отримати сплавленням, а потім відлити з них частини інструментів для зброї ближнього бою або інструментів для добування.
+ranged_materials=Матеріали 3-го рівня для дальнього бою
+ranged_materials.subtext=Ці матеріали можна отримати сплавленням, а потім відлити з них частини інструментів для зброї дальнього бою, як-от луків.
+armor_materials=Матеріали 3-го рівня для обладунків
+armor_materials.subtext=З цих матеріалів можна відлити обладунки та щити.
+
+tools=Широкі інструменти
+tools.subtext=Для створення широких інструментів потрібне Інженерне ковадло
+tools.group_general=Загальні
+tools.group_ranged=Дальній бій
+tools.group_info=Інформація
+
+armor=Могутні обладунки
+armor.subtext=Сплави відкривають ширший вибір матеріалів для створення обладунків. Вони можуть давати додаткові здібності понад базові комплекти, як-от спорядження мандрівника.
+
+smeltery=Плавильня
+
+abilities=Здібності
+abilities.subtext=Здібності потужніші за покращення, але слотів для них менше.
+abilities.group_general=Загальні
+abilities.group_harvest=Добування
+abilities.group_melee=Ближній бій
+abilities.group_ranged=Дальній бій
+abilities.group_interact=Взаємодія
+abilities.group_armor=Обладунки
+abilities.group_armor.helmet=Шолом
+abilities.group_armor.chestplate=Нагрудник
+abilities.group_armor.leggings=Поножі
+abilities.group_armor.boots=Черевики
+abilities.group_armor.shield=Щит
+upgrades.subtext=Інструменти можна покращувати за допомогою покращень, проте до кожного інструмента можна застосувати лише обмежену кількість.
+
+defense=Захист
+defense.subtext=Модифікатори захисту можна застосовувати лише до обладунків, використовуючи слоти захисту.
+defense.group_protection=Захист від шкоди
+defense.group_special=Особливі

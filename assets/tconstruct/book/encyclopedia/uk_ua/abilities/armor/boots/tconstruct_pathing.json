@@ -1,0 +1,14 @@
+{
+  "modifier_id": "tconstruct:pathing",
+  "text": [
+    {
+      "text": "Втоптує траву під ногами, залишаючи за Вами стежку. Розширено збільшує зону дії."
+    }
+  ],
+  "more_text_space": true,
+  "tool_filter": "tconstruct:modifiable/armor/boots",
+  "effects": [
+    "Максимум 1 рівень",
+    "Потребує 1 слот здібності"
+  ]
+}

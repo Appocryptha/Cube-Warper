@@ -1,0 +1,13 @@
+{
+  "modifier_id": "tconstruct:headlight",
+  "text": [
+    {
+      "text": "Візуально підсвічує блоки навколо Вас."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Один рівень",
+    "Потребує 1 слот покращення"
+  ]
+}

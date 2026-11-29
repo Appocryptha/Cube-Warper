@@ -1,0 +1,15 @@
+{
+  "modifier_id": "tconstruct:haste",
+  "text": [
+    {
+      "text": "На інструментах для добування дає +4 до швидкості добування за рівень."
+    }
+  ],
+  "more_text_space": true,
+  "tool_filter": "tconstruct:modifiable/harvest",
+  "effects": [
+    "Рівні можна додавати поступово",
+    "Максимум 5 рівнів",
+    "Потребує 1 слот покращення на рівень"
+  ]
+}

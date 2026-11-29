@@ -1,0 +1,14 @@
+{
+  "modifier_id": "tconstruct:glowing",
+  "text": [
+    {
+      "text": "Під час ходьби ставить сяйва в темних місцях поблизу. Кожне сяйво забирає 5 міцності. Радіус можна збільшити модифікатором розширено."
+    }
+  ],
+  "more_text_space": true,
+  "tool_filter": "tconstruct:modifiable/armor/boots",
+  "effects": [
+    "Максимум 1 рівень",
+    "Потребує 1 слот здібності"
+  ]
+}

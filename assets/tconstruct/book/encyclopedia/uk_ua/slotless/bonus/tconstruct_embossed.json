@@ -1,0 +1,13 @@
+{
+  "modifier_id": "tconstruct:embossed",
+  "text": [
+    {
+      "text": "Дає +1 слот покращення."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Максимум 1 рівень",
+    "Без слотів"
+  ]
+}

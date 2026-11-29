@@ -1,0 +1,14 @@
+{
+  "title": "Інтерфейс плавильника",
+  "image": {
+    "file": "tconstruct:book/images/alloyergui.png",
+    "width": 166,
+    "height": 78
+  },
+  "text": [
+    {
+      "text": "Звичайний інтерфейс плавильника, хоча деталей може бути більше або менше",
+      "paragraph": true
+    }
+  ]
+}
