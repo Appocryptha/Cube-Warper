@@ -1,0 +1,16 @@
+{
+  "title": "Іхор",
+  "item": [
+    "tconstruct:ichor_slime_ball",
+    "tconstruct:ichor_congealed_slime",
+    "tconstruct:ichor_slime",
+    "tconstruct:ichor_slime_crystal",
+    "tconstruct:ichor_slime_crystal_block"
+  ],
+  "text": [
+    {
+      "text": "Пломенисту кров можна отримати, розтопивши іхор, хоча це менш зручно, бо для цього потрібне гарячіше паливо. Проте зрештою Ви в плюсі, тож це може бути корисним, щоб збільшити запаси, коли отримаєте пломенисту кров з іншого джерела.",
+      "paragraph": true
+    }
+  ]
+}

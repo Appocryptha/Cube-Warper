@@ -1,0 +1,13 @@
+{
+  "modifier_id": "tconstruct:knockback_resistance",
+  "text": [
+    {
+      "text": "Зменшує відкидання на 10%."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Максимум 1 рівень на частину",
+    "Потребує 1 слот захисту"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Виклик Зниклих",
+  "icon": "untagged_mobs:item_missing",
+  "category": "patchouli:ritual",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "untagged_mobs:item_missing",
+      "title": "Виклик Зниклих",
+      "text": "Зниклі, або Non-Players, — дивні смертоносні сутності, що складаються зі зниклих текстур. $(br2)Якщо їх спровокувати, вони нападатимуть на гравця, а після смерті випускатимуть Missing Core. $(br2)Знайте: у бою з ними вони можуть робити все, що вміє звичайний гравець, а тому вони неймовірно смертоносні."
+    },
+    {
+      "type": "patchouli:ritual",
+      "input1": "untagged_mobs:nothing",
+      "input2": "untagged_mobs:nothing",
+      "input3": "untagged_mobs:nothing",
+      "input4": "untagged_mobs:nothing",
+      "input5": "untagged_mobs:nothing",
+      "input6": "untagged_mobs:nothing",
+      "input7": "untagged_mobs:nothing",
+      "input8": "untagged_mobs:nothing",
+      "input9": "enderio:ensouled_chassis"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Плавильник",
+  "image": {
+    "file": "tconstruct:book/images/alloyer.png"
+  },
+  "text": [
+    {
+      "text": "Попереду сплави!",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "modifier_id": "tconstruct:fiery",
+  "text": [
+    {
+      "text": "Підпалює атакованих мобів на 5 секунд за рівень."
+    }
+  ],
+  "more_text_space": true,
+  "tool_filter": "tconstruct:modifiable/melee",
+  "effects": [
+    "Рівні можна додавати поступово",
+    "Максимум 5 рівнів",
+    "Потребує 1 слот покращення на рівень"
+  ]
+}

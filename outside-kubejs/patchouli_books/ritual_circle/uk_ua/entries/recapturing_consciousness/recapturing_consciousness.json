@@ -1,0 +1,26 @@
+{
+  "name": "Повторне захоплення свідомості",
+  "icon": "kubejs:recaptured_consciousness",
+  "category": "patchouli:ritual",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:recaptured_consciousness",
+      "title": "Повторне захоплення свідомості",
+      "text": "Crimson Eyes, схоже, якимось чином прив'язані до давніх колон. $(br2)За допомогою цього ритуалу можна розібрати цю систему, ув'язнивши її в нашому власному Consciousness Container."
+    },
+    {
+      "type": "patchouli:ritual",
+      "input1": "kubejs:crimson_eye",
+      "input2": "kubejs:computer",
+      "input3": "kubejs:computer",
+      "input4": "kubejs:computer",
+      "input5": "kubejs:computer",
+      "input6": "kubejs:vector_operator_lightning",
+      "input7": "kubejs:vector_operator_lightning",
+      "input8": "kubejs:vector_operator_lightning",
+      "input9": "kubejs:recaptured_consciousness_empty"
+    }
+  ]
+}

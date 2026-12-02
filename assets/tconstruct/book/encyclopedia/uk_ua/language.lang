@@ -1,0 +1,69 @@
+intro=Вступ
+
+tools=Інструменти
+tools.group_small=Малі
+tools.group_large=Широкі
+tools.group_ranged=Дальні
+tools.group_ancient=Стародавні
+tools.group_staff=Посохи
+tools.tconstruct.earth_staff=Слиз
+tools.tconstruct.sky_staff=Небослиз
+tools.tconstruct.ichor_staff=Іхор
+tools.tconstruct.ender_staff=Ендерслиз
+armor=Обладунки
+
+materials_harvest=Загальні матеріали
+materials_harvest.subtext=Матеріали для створення зброї ближнього бою чи інструментів для добування.
+materials_ranged=Матеріали для дальнього бою
+materials_ranged.subtext=Матеріали для створення дальньої зброї.
+materials_ammo=Матеріали для боєприпасів
+materials_ammo.subtext=Матеріали для створення стріл і сюрікенів.
+materials_armor=Матеріали для обладунків
+materials_armor.subtext=Матеріали для створення обладунків і щитів.
+materials_slime=Матеріали для слизового костюма
+materials_slime.subtext=У цьому розділі описано ефекти всіх матеріалів, що використовуються для створення слизового костюма.
+
+upgrades=Покращення
+upgrades.subtext=Кожен інструмент має обмежену загальну кількість слотів покращень.
+upgrades.group_general=Загальні
+upgrades.group_harvest=Добування
+upgrades.group_weapon=Ближній бій
+upgrades.group_ranged=Дальні
+upgrades.group_damage=Підсилення шкоди
+upgrades.group_armor=Обладунки
+upgrades.group_armor.helmet=Шолом
+upgrades.group_armor.chestplate=Нагрудник
+upgrades.group_armor.leggings=Наголінники
+upgrades.group_armor.boots=Чоботи
+upgrades.boots.tconstruct.feather_fall=Невагомість
+# can add other modifiers using [section].[prefix].[mod_id].[modifier_id], we just use this for long names
+# you should also be able to leave off feather falling in your language and it will fallback to the language .json
+# see the section json to find the prefix, any modifier type that defines that can use it
+
+defense=Захист
+defense.subtext=Замість властивостей матеріалів обладунки мають слоти захисту для покращення захисту.
+defense.group_protection=Захист
+defense.group_special=Особливі
+
+slotless=Без слотів
+slotless.subtext=Модифікатори без слотів не потребують жодних слотів.
+slotless.group_general=Загальні
+slotless.group_bonus=Бонусні
+slotless.group_cosmetic=Косметичні
+
+abilities=Здібності
+abilities.subtext=Модифікатори-здібності мають менше слотів, ніж покращення, але сильніші на один слот.
+abilities.group_general=Загальні
+abilities.group_harvest=Добування
+abilities.group_melee=Ближній бій
+abilities.group_ranged=Дальні
+abilities.group_interact=Взаємодія
+abilities.group_armor=Обладунки
+abilities.group_armor.helmet=Шолом
+abilities.group_armor.chestplate=Нагрудник
+abilities.group_armor.leggings=Наголінники
+abilities.group_armor.boots=Чоботи
+abilities.group_armor.shield=Щит
+
+fluid_effects=Ефекти рідин
+fluid_effects.subtext=Ефекти рідин визначають поведінку, коли рідина потрапляє на блок чи істоту через різні модифікатори, як-от плювок, розливання й бризк.

@@ -1,0 +1,14 @@
+{
+  "modifier_id": "tconstruct:necrotic",
+  "text": [
+    {
+      "text": "Критичні удари лікують 5% завданої шкоди за рівень. Інструмент втрачає 1 додаткову міцність за рівень."
+    }
+  ],
+  "more_text_space": true,
+  "tool_filter": "tconstruct:modifiable/melee",
+  "effects": [
+    "Максимум 5 рівнів",
+    "Потребує 1 слот покращення на рівень"
+  ]
+}

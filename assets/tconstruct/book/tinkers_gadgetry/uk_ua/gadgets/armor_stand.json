@@ -1,0 +1,13 @@
+{
+  "title": "Fancy Armor Stands",
+  "image": {
+    "file": "tconstruct:book/images/armor_stand.png",
+    "width": 140,
+    "height": 82
+  },
+  "text": [
+    {
+      "text": "Використовуючи інші види дерева й кістки, я винайшов нові види підставок для обладунків."
+    }
+  ]
+}

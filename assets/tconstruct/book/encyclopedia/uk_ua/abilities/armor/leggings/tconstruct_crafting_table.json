@@ -1,0 +1,13 @@
+{
+  "modifier_id": "tconstruct:crafting_table",
+  "text": [
+    {
+      "text": "Додає верстак 3x3 в інвентар інструмента."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Максимум 1 рівень",
+    "Потребує 1 слот здібності"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Вступ",
+  "icon": "alexscaves:desolate_dagger",
+  "category": "patchouli:ritual",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexscaves:desolate_dagger",
+      "title": "Темна святиня",
+      "text": "У вимірі 64, відомому декому як Carrion-485, є святиня, здатна спрямовувати шалену кількість темної енергії. $(br2)Ця споруда складається з 8 колон, що стоять колом навколо однієї центральної."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+intro=Вступ
+melter=Топильник
+moving_fluids=Переміщення рідин
+casting=Відливання
+worktable=Робочий стіл модифікацій
+melee_harvest_materials=Загальні матеріали 2-го рівня
+melee_harvest_materials.subtext=З цих матеріалів можна відливати частини інструментів для зброї ближнього бою чи добувальних інструментів.
+ranged_materials=Матеріали 2-го рівня для дальнього бою
+ranged_materials.subtext=З цих матеріалів можна відливати частини інструментів для зброї дальнього бою, як-от луків.
+armor_materials=Матеріали 2-го рівня для обладунків
+armor_materials.subtext=З цих матеріалів можна відливати обладунки та щити.
+
+further_reading=Додаткове читання
+
+armor=Мізерні обладунки
+armor.subtext=Оберіть свій шлях в обладунках: мандрівницькі дають багато можливостей для модифікаторів і більше місця для здібностей, а латні — більше шансів на захист. Якщо у Вас немає почуття стилю, можна поєднати обидва.
+
+upgrades=Покращення
+upgrades.subtext=Інструменти можна посилювати покращеннями, хоча на один інструмент їх можна застосувати лише обмежену кількість.
+upgrades.group_general=Загальні
+upgrades.group_harvest=Добування
+upgrades.group_melee=Ближній бій
+upgrades.group_ranged=Дальній бій
+upgrades.group_damage=Додаткова шкода
+upgrades.group_armor=Обладунки
+upgrades.group_armor.helmet=Шолом
+upgrades.group_armor.chestplate=Нагрудник
+upgrades.group_armor.leggings=Поножі
+upgrades.group_armor.boots=Чоботи
+upgrades.boots.tconstruct.feather_fall=Невагомість
+# can add other modifiers using [section].[prefix].[mod_id].[modifier_id], we just use this for long names
+# you should also be able to leave off feather falling in your language and it will fallback to the language .json
+# see the section json to find the prefix, any modifier type that defines that can use it
+
+slotless=Модифікатори без слотів
+slotless.subtext=Ці модифікатори не потребують жодних слотів, тож можна мати їх усі, якщо забажаєте.
+slotless.group_slotless=Загальні
+slotless.group_bonus_upgrades=Слоти++
+slotless.group_cosmetic=Косметичні
